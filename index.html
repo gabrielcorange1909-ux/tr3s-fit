@@ -14,10 +14,7 @@ header a{color:#fff;text-decoration:none;font-weight:bold;font-size:14px}
 .hero{text-align:center;padding:60px 20px;background:radial-gradient(circle,#3a0005,#000 70%)}
 .badge{width:200px;height:200px;border-radius:50%;background:#000;border:3px solid #222;box-shadow:0 0 40px #d10f1a88;display:flex;align-items:center;justify-content:center;margin:auto;font-size:52px}
 .hero h1{font-size:40px;margin:24px 0 10px}.hero h1 span{color:#e0141f}
-.hero p{color:#ccc}
-.code{max-width:420px;margin:30px auto;padding:24px;border:2px solid #d10f1a;border-radius:16px;background:#140003}
-.code .n{font-size:46px;letter-spacing:10px;font-weight:bold;color:#ff2a35;font-family:monospace;margin-top:8px}
-.bar{height:6px;background:#333;border-radius:3px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:#e0141f}
+.hero p{color:#ccc;margin-bottom:28px}
 h2{text-align:center;margin:40px 0 20px;font-size:30px}h2 span{color:#e0141f}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;padding:0 20px 40px;max-width:1200px;margin:auto}
 .card{background:linear-gradient(160deg,#1c1c1c,#0e0e0e);border:1px solid #2a2a2a;border-top:4px solid #d10f1a;border-radius:14px;padding:24px;text-align:left}
@@ -33,7 +30,6 @@ footer{text-align:center;padding:30px;background:#000;color:#888;line-height:1.8
 <div class="badge logo">TR<span class="r">3</span>S</div>
 <h1>Treine forte na <span>Tr3s Fit</span></h1>
 <p>Planos para todos os objetivos: sozinho, em casal ou em família.</p>
-<div class="code"><p>CÓDIGO DE ACESSO DA PRÉVIA</p><div class="n" id="c">------</div><p id="t" style="color:#aaa;margin-top:8px"></p><div class="bar"><i id="b"></i></div></div>
 <a class="btn" href="https://wa.me/5551991632779">Fale no WhatsApp</a>
 </section>
 <h2 id="planos">Nossos <span>planos</span></h2>
@@ -44,12 +40,6 @@ footer{text-align:center;padding:30px;background:#000;color:#888;line-height:1.8
 <div class="card"><h3>PLANO</h3><h4>CASAL</h4><ul><li>Cobrança mensal</li><li>Acesso ilimitado</li><li>Mais motivação e economia para treinar em dupla</li></ul><a class="btn" href="https://wa.me/5551991632779?text=Quero%20saber%20sobre%20o%20Plano%20Casal">Quero este</a></div>
 <div class="card"><h3>PLANO</h3><h4>FAMÍLIA</h4><ul><li>Cobrança mensal</li><li>Acesso ilimitado</li><li>Treinem juntos com desconto exclusivo</li></ul><a class="btn" href="https://wa.me/5551991632779?text=Quero%20saber%20sobre%20o%20Plano%20Fam%C3%ADlia">Quero este</a></div>
 </div>
-<footer><div class="logo" style="font-size:22px;color:#fff">TR<span class="r">3</span>S <small>FIT</small></div>WhatsApp: +55 51 99163-2779<br><small>Prévia demonstrativa</small></footer>
-<script>
-const P=600000;
-function code(w){let h=2166136261^w;for(let i=0;i<5;i++){h=Math.imul(h^(h>>>13),1597334677)}return String((h>>>0)%1000000).padStart(6,'0')}
-function tick(){const n=Date.now(),w=Math.floor(n/P),r=P-(n%P);document.getElementById('c').textContent=code(w);const m=Math.floor(r/60000),s=Math.floor(r%60000/1000);document.getElementById('t').textContent='Novo código em '+m+':'+String(s).padStart(2,'0');document.getElementById('b').style.width=(r/P*100)+'%'}
-tick();setInterval(tick,1000);
-</script>
+<footer><div class="logo" style="font-size:22px;color:#fff">TR<span class="r">3</span>S <small>FIT</small></div>WhatsApp: +55 51 99163-2779<br><small>© 2026 Tr3s Fit</small></footer>
 </body>
 </html>
