@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tr3s Fit</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#0b0b0b;color:#fff}
+.logo{font-weight:900;letter-spacing:2px}.logo .r{color:#e0141f;font-style:italic}.logo small{font-size:.4em;letter-spacing:1px}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:#000;border-bottom:2px solid #d10f1a;position:sticky;top:0;z-index:5}
+header .logo{font-size:26px}
+header a{color:#fff;text-decoration:none;font-weight:bold;font-size:14px}
+.hero{text-align:center;padding:60px 20px;background:radial-gradient(circle,#3a0005,#000 70%)}
+.badge{width:200px;height:200px;border-radius:50%;background:#000;border:3px solid #222;box-shadow:0 0 40px #d10f1a88;display:flex;align-items:center;justify-content:center;margin:auto;font-size:52px}
+.hero h1{font-size:40px;margin:24px 0 10px}.hero h1 span{color:#e0141f}
+.hero p{color:#ccc}
+.code{max-width:420px;margin:30px auto;padding:24px;border:2px solid #d10f1a;border-radius:16px;background:#140003}
+.code .n{font-size:46px;letter-spacing:10px;font-weight:bold;color:#ff2a35;font-family:monospace;margin-top:8px}
+.bar{height:6px;background:#333;border-radius:3px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:#e0141f}
+h2{text-align:center;margin:40px 0 20px;font-size:30px}h2 span{color:#e0141f}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;padding:0 20px 40px;max-width:1200px;margin:auto}
+.card{background:linear-gradient(160deg,#1c1c1c,#0e0e0e);border:1px solid #2a2a2a;border-top:4px solid #d10f1a;border-radius:14px;padding:24px;text-align:left}
+.card h3{font-size:14px;color:#aaa;letter-spacing:2px}.card h4{font-size:30px;color:#ff2a35;margin-bottom:14px}
+.card ul{list-style:none;padding:0;margin-bottom:20px}.card li{padding:6px 0;color:#ddd;font-size:15px}.card li:before{content:'\2022  ';color:#e0141f}
+.btn{display:inline-block;background:#d10f1a;color:#fff;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:bold}
+footer{text-align:center;padding:30px;background:#000;color:#888;line-height:1.8}
+</style>
+</head>
+<body>
+<header><div class="logo">TR<span class="r">3</span>S <small>FIT</small></div><a href="#planos">Planos</a></header>
+<section class="hero">
+<div class="badge logo">TR<span class="r">3</span>S</div>
+<h1>Treine forte na <span>Tr3s Fit</span></h1>
+<p>Planos para todos os objetivos: sozinho, em casal ou em família.</p>
+<div class="code"><p>CÓDIGO DE ACESSO DA PRÉVIA</p><div class="n" id="c">------</div><p id="t" style="color:#aaa;margin-top:8px"></p><div class="bar"><i id="b"></i></div></div>
+<a class="btn" href="https://wa.me/5551991632779">Fale no WhatsApp</a>
+</section>
+<h2 id="planos">Nossos <span>planos</span></h2>
+<div class="grid">
+<div class="card"><h3>PLANO</h3><h4>MENSAL</h4><ul><li>Cobrança mensal</li><li>Acesso ilimitado</li><li>Ideal para quem quer flexibilidade</li></ul><a class="btn" href="https://wa.me/5551991632779?text=Quero%20saber%20sobre%20o%20Plano%20Mensal">Quero este</a></div>
+<div class="card"><h3>PLANO</h3><h4>TRIMESTRAL</h4><ul><li>Acesso ilimitado</li><li>Avaliação física mensal</li><li>Mais vantagens com compromisso de 3 meses</li></ul><a class="btn" href="https://wa.me/5551991632779?text=Quero%20saber%20sobre%20o%20Plano%20Trimestral">Quero este</a></div>
+<div class="card"><h3>PLANO</h3><h4>ANUAL</h4><ul><li>Acesso ilimitado</li><li>Avaliação física mensal</li><li>Melhor custo-benefício para resultado duradouro</li></ul><a class="btn" href="https://wa.me/5551991632779?text=Quero%20saber%20sobre%20o%20Plano%20Anual">Quero este</a></div>
+<div class="card"><h3>PLANO</h3><h4>CASAL</h4><ul><li>Cobrança mensal</li><li>Acesso ilimitado</li><li>Mais motivação e economia para treinar em dupla</li></ul><a class="btn" href="https://wa.me/5551991632779?text=Quero%20saber%20sobre%20o%20Plano%20Casal">Quero este</a></div>
+<div class="card"><h3>PLANO</h3><h4>FAMÍLIA</h4><ul><li>Cobrança mensal</li><li>Acesso ilimitado</li><li>Treinem juntos com desconto exclusivo</li></ul><a class="btn" href="https://wa.me/5551991632779?text=Quero%20saber%20sobre%20o%20Plano%20Fam%C3%ADlia">Quero este</a></div>
+</div>
+<footer><div class="logo" style="font-size:22px;color:#fff">TR<span class="r">3</span>S <small>FIT</small></div>WhatsApp: +55 51 99163-2779<br><small>Prévia demonstrativa</small></footer>
+<script>
+const P=600000;
+function code(w){let h=2166136261^w;for(let i=0;i<5;i++){h=Math.imul(h^(h>>>13),1597334677)}return String((h>>>0)%1000000).padStart(6,'0')}
+function tick(){const n=Date.now(),w=Math.floor(n/P),r=P-(n%P);document.getElementById('c').textContent=code(w);const m=Math.floor(r/60000),s=Math.floor(r%60000/1000);document.getElementById('t').textContent='Novo código em '+m+':'+String(s).padStart(2,'0');document.getElementById('b').style.width=(r/P*100)+'%'}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
